@@ -9,8 +9,9 @@ ejecutable parcheado. Se enciende y se apaga en el lanzador.
 
 ![El menú principal en español](docs/images/pc-menu-es.png)
 
-> **Dónde se probó:** en Windows y en una **Xbox Series X** en modo desarrollador, a través del port
-> UWP de este juego. En una Series S **nunca** se ha probado: nada de aquí se ha medido en una.
+> **Dónde se probó:** en Windows, y en una **Xbox Series X** y una **Xbox Series S** en modo
+> desarrollador, a través del port UWP de este juego. En la Series S se ha jugado con mando y va bien;
+> allí no se ha medido nada.
 
 ## Qué está en español
 

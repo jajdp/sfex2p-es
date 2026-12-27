@@ -2,6 +2,15 @@
 
 All notable changes to this mod. Dates are `YYYY-MM-DD`.
 
+## [1.0.5] — 2026-12-27
+
+### Changed
+
+- **It has now been played on an Xbox Series S, and it runs well.** The README used to say that console
+  had never been tried, because it had not. Played with a controller in December 2026, through the UWP
+  port of this game and with the same files as on the Series X. Nothing was measured there, and the mod
+  is the same as in 1.0.4.
+
 ## [1.0.4] — 2026-11-03
 
 ### Changed
